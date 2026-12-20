@@ -26,10 +26,7 @@ Shipping ugly and improving 💪🏾
 
 ### 🤝 Let's Connect
 
-<<<<<<< HEAD
-- GitHub: [@Jawad41](https://github.com/YOUR_USERNAME)
-=======
+- # GitHub: [@Jawad41](https://github.com/YOUR_USERNAME)
 - GitHub: [@jawad-mwadama](https://github.com/jawad-mwadama)
->>>>>>> 8aa33abfd26ebea18d5bb239c6471953943e57cf
 
 ---
