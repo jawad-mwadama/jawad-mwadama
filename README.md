@@ -1,4 +1,4 @@
-# Hey, I'm Ally 👋
+# Hey, I'm Jawad 👋
 
 ### I ship Cool stuff (At least i am trying to 😉)
 
@@ -22,17 +22,14 @@
 
 Shipping ugly and improving 💪🏾
 
-### 📊 My GitHub Journey
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
 ---
 
 ### 🤝 Let's Connect
 
+<<<<<<< HEAD
 - GitHub: [@Jawad41](https://github.com/YOUR_USERNAME)
+=======
+- GitHub: [@jawad-mwadama](https://github.com/jawad-mwadama)
+>>>>>>> 8aa33abfd26ebea18d5bb239c6471953943e57cf
 
 ---
